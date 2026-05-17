@@ -1,0 +1,14 @@
+{
+  "name": "agentpack",
+  "version": "0.1.0",
+  "description": "Installer for AgentPack Kiro slash-command packs.",
+  "bin": {
+    "agentpack": "bin/agentpack.js"
+  },
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "smoke": "node bin/agentpack.js --help && node bin/agentpack.js list"
+  }
+}

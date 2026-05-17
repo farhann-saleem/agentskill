@@ -1,0 +1,162 @@
+[
+  {
+    "name": "agentpack",
+    "description": "Main Kiro slash command that coordinates AgentPack planning, style selection, session files, execution flow, testing, security review, and memory updates.",
+    "category": "orchestrator",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/agentpack-kiro-packs",
+      "installer product requirements"
+    ],
+    "output_path": ".kiro/skills/agentpack/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "product-designer",
+    "description": "Force product clarity before implementation.",
+    "category": "product-design",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md",
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/kiro-conversion-plan.md"
+    ],
+    "output_path": ".kiro/skills/product-designer/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "brainstorming",
+    "description": "Explore product and engineering options before coding.",
+    "category": "brainstorming",
+    "source": "converted",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/keep/writing-plans/doc-coauthoring/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/brainstorming/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "implementation-planner",
+    "description": "Turn an approved idea into a file-level build plan.",
+    "category": "implementation-planning",
+    "source": "converted",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/keep/writing-plans/doc-coauthoring/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/implementation-planner/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "sequential-thinking",
+    "description": "Break complex multi-step tasks into an ordered reasoning chain with explicit completion signals.",
+    "category": "planning",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "installer product requirements"
+    ],
+    "output_path": ".kiro/skills/sequential-thinking/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "frontend-taste",
+    "description": "Raise frontend quality and block generic UI output.",
+    "category": "frontend-ui",
+    "source": "merged",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/keep/frontend-ui/frontend-design/SKILL.md",
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/maybe/theme-factory/SKILL.md",
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/maybe/canvas-design/SKILL.md",
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/maybe/web-artifacts-builder/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/frontend-taste/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "webapp-testing",
+    "description": "Verify browser apps directly instead of guessing.",
+    "category": "webapp-testing",
+    "source": "converted",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/keep/webapp-testing/webapp-testing/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/webapp-testing/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "skill-creator",
+    "description": "Create and improve AgentPack or Kiro skills.",
+    "category": "skill-creator",
+    "source": "converted",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/keep/skill-creator/skill-creator/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/skill-creator/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "session-memory",
+    "description": "Maintain durable project and session memory.",
+    "category": "session-memory",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md"
+    ],
+    "output_path": ".kiro/skills/session-memory/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "compact-context",
+    "description": "Create a compressed handoff for future sessions.",
+    "category": "compact-context",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md"
+    ],
+    "output_path": ".kiro/skills/compact-context/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "security-review",
+    "description": "Review changes for trust and safety risk before finalization.",
+    "category": "security-review",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md"
+    ],
+    "output_path": ".kiro/skills/security-review/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "graphql-review",
+    "description": "Review GraphQL schema, resolvers, and API behavior.",
+    "category": "graphql",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md"
+    ],
+    "output_path": ".kiro/skills/graphql-review/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "architecture-review",
+    "description": "Analyze module boundaries, dependency direction, and migration options.",
+    "category": "architecture-improvement",
+    "source": "merged",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md",
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/maybe/mcp-builder/SKILL.md"
+    ],
+    "output_path": ".kiro/skills/architecture-review/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  },
+  {
+    "name": "caveman-token-compression",
+    "description": "Compress technical responses while preserving exact literals and safety.",
+    "category": "caveman-token-compression",
+    "source": "created-from-scratch",
+    "input_sources_used": [
+      "/home/farhann-saleem/Desktop/github/hackathon/kiro/clean-skills/reports/missing-skills.md"
+    ],
+    "output_path": ".kiro/skills/caveman-token-compression/SKILL.md",
+    "recommended_install_target": ".kiro/skills"
+  }
+]

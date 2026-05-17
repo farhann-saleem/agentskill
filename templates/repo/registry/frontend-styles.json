@@ -1,0 +1,44 @@
+[
+  {
+    "id": "editorial-modern",
+    "label": "Editorial Modern",
+    "summary": "Sharp, content-led, asymmetrical, high-contrast.",
+    "good_for": ["marketing pages", "launch pages", "story-led dashboards"],
+    "avoid": ["uniform card grids", "soft generic SaaS look"]
+  },
+  {
+    "id": "brutalist-product",
+    "label": "Brutalist Product",
+    "summary": "Raw, hard-edged, assertive, utility-forward.",
+    "good_for": ["dev tools", "admin panels", "bold product demos"],
+    "avoid": ["soft gradients", "rounded startup defaults"]
+  },
+  {
+    "id": "calm-saas",
+    "label": "Calm SaaS",
+    "summary": "Trustworthy, readable, structured, operational.",
+    "good_for": ["B2B dashboards", "settings flows", "workflow apps"],
+    "avoid": ["overly loud branding", "novelty-first layouts"]
+  },
+  {
+    "id": "luxury-minimal",
+    "label": "Luxury Minimal",
+    "summary": "Sparse, premium, high-restraint, material-aware.",
+    "good_for": ["brand sites", "premium products", "high-focus landing pages"],
+    "avoid": ["dense control surfaces", "multi-accent palettes"]
+  },
+  {
+    "id": "playful-contrast",
+    "label": "Playful Contrast",
+    "summary": "Energetic, vivid, layered, memorable.",
+    "good_for": ["consumer features", "creative tools", "hackathon demos"],
+    "avoid": ["random whimsy", "mixed component personalities"]
+  },
+  {
+    "id": "terminal-industrial",
+    "label": "Terminal Industrial",
+    "summary": "Technical, dense, command-center oriented.",
+    "good_for": ["observability tools", "infra panels", "operator consoles"],
+    "avoid": ["glossy marketing treatment", "soft consumer styling"]
+  }
+]

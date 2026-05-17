@@ -1,0 +1,70 @@
+[
+  {
+    "name": "core-pack",
+    "description": "Foundational product, planning, memory, and compact-context skills.",
+    "skills": [
+      "product-designer",
+      "brainstorming",
+      "implementation-planner",
+      "sequential-thinking",
+      "session-memory",
+      "compact-context"
+    ]
+  },
+  {
+    "name": "frontend-pack",
+    "description": "Frontend quality and browser verification skills.",
+    "skills": [
+      "frontend-taste",
+      "webapp-testing"
+    ]
+  },
+  {
+    "name": "security-pack",
+    "description": "Pre-final security review skill.",
+    "skills": [
+      "security-review"
+    ]
+  },
+  {
+    "name": "backend-pack",
+    "description": "Backend review skills for GraphQL and architecture.",
+    "skills": [
+      "graphql-review",
+      "architecture-review"
+    ]
+  },
+  {
+    "name": "creator-pack",
+    "description": "Skill authoring and refinement workflow.",
+    "skills": [
+      "skill-creator"
+    ]
+  },
+  {
+    "name": "compression-pack",
+    "description": "Response compression controls for long technical sessions.",
+    "skills": [
+      "caveman-token-compression"
+    ]
+  },
+  {
+    "name": "all",
+    "description": "All supporting AgentPack skills.",
+    "skills": [
+      "product-designer",
+      "brainstorming",
+      "implementation-planner",
+      "sequential-thinking",
+      "frontend-taste",
+      "webapp-testing",
+      "session-memory",
+      "compact-context",
+      "security-review",
+      "graphql-review",
+      "architecture-review",
+      "skill-creator",
+      "caveman-token-compression"
+    ]
+  }
+]
