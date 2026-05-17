@@ -1,14 +1,39 @@
 {
   "name": "agentpack",
   "version": "0.1.0",
-  "description": "Installer for AgentPack Kiro slash-command packs.",
+  "description": "One-time installer for AgentPack Kiro slash-command packs for vibe coders.",
   "bin": {
     "agentpack": "bin/agentpack.js"
   },
   "type": "commonjs",
+  "files": [
+    "bin",
+    "registry",
+    "templates",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farhann-saleem/agentskill.git"
+  },
+  "homepage": "https://github.com/farhann-saleem/agentskill",
+  "bugs": {
+    "url": "https://github.com/farhann-saleem/agentskill/issues"
+  },
+  "keywords": [
+    "agentpack",
+    "kiro",
+    "installer",
+    "slash-command",
+    "workflow",
+    "vibe-coding"
+  ],
   "license": "UNLICENSED",
-  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
-    "smoke": "node bin/agentpack.js --help && node bin/agentpack.js list"
+    "smoke": "node bin/agentpack.js --help && node bin/agentpack.js list",
+    "pack:check": "npm pack"
   }
 }

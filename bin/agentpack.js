@@ -80,13 +80,14 @@ function printHelp() {
   console.log(`agentpack v${VERSION}
 
 Install AgentPack once, then use /agentpack inside Kiro.
+Built for vibe coders who want one installer command and one slash command.
 
 Commands:
-  agentpack install [--dry-run] [--force] [--target kiro]
-  agentpack list
-  agentpack status
-  agentpack doctor
-  agentpack uninstall --soft [--yes] [--dry-run]
+  agentpack install [--dry-run] [--force] [--target kiro]   Install into current repo
+  agentpack list                                            List packs and skills
+  agentpack status                                          Show install status
+  agentpack doctor                                          Check required files
+  agentpack uninstall --soft [--yes] [--dry-run]           Remove AgentPack-generated files
   agentpack --help
 
 Examples:
@@ -94,6 +95,8 @@ Examples:
   agentpack install --dry-run
   agentpack doctor
   agentpack uninstall --soft
+  npx github:farhann-saleem/agentskill install
+  npx git+https://github.com/farhann-saleem/agentskill.git install
 
 After install:
   Open Kiro in your repo.
